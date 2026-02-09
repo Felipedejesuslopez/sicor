@@ -1,0 +1,53 @@
+:root {
+  /* Colores principales */
+  --color-bg: #F4F4F4;
+  --color-text: #7A7A7A;
+  --color-dark: #001219;
+  --color-accent: #E9D8A6;
+
+  /* Colores secundarios */
+  --color-primary: #0A9396;
+  --color-primary-dark: #005F73;
+  --color-primary-light: #94D2BD;
+  --color-secondary-dark: #003049;
+
+  /* Fuentes */
+  --font-title: 'Uturna Round', sans-serif; /* Si la agregamos con @font-face */
+  --font-subtitle: 'Antonio', sans-serif;
+  --font-body: 'Open Sans', 'Montserrat', 'Lato', sans-serif;
+}
+
+/* Estilos base */
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+  color: var(--color-dark);
+}
+
+h2, h3 {
+  font-family: var(--font-subtitle);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+button {
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+button:hover {
+  background-color: var(--color-primary-dark);
+}
